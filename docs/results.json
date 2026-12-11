@@ -1,221 +1,277 @@
 {
-  "updated_at": "2026-12-10T09:31:32.895503+00:00",
+  "updated_at": "2026-12-11T10:53:56.330162+00:00",
   "timeframe": "1d",
   "ativos": [
     {
       "ativo": "HGRE11.SA",
-      "preco": 109.550003,
-      "var_pct": 0.22,
+      "preco": 107.830002,
+      "var_pct": -1.57,
       "sinal": "AGUARDAR",
-      "score": -39,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 42.8,
+        "rsi": 38.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KNRI11.SA",
-      "preco": 147.100006,
-      "var_pct": -0.81,
-      "sinal": "AGUARDAR",
-      "score": -37,
+      "preco": 146.5,
+      "var_pct": -0.41,
+      "sinal": "VENDER",
+      "score": -52,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 47.5,
+        "rsi": 46.4,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RCRB11.SA",
-      "preco": 131.089996,
-      "var_pct": 0.33,
+      "preco": 129.389999,
+      "var_pct": -1.3,
       "sinal": "AGUARDAR",
-      "score": 37,
+      "score": 35,
       "indicadores": {
         "hilo": "Acima",
         "supertrend": "Alta",
-        "rsi": 52.7,
+        "rsi": 49.4,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "JSRE11.SA",
-      "preco": 57.950001,
-      "var_pct": -1.11,
-      "sinal": "AGUARDAR",
-      "score": 34,
+      "preco": 57.57,
+      "var_pct": -0.66,
+      "sinal": "VENDER",
+      "score": -53,
       "indicadores": {
-        "hilo": "Acima",
-        "supertrend": "Alta",
-        "rsi": 47.5,
+        "hilo": "Abaixo",
+        "supertrend": "Baixa",
+        "rsi": 45.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "PVBI11.SA",
-      "preco": 59.830002,
-      "var_pct": -3.0,
+      "preco": 59.689999,
+      "var_pct": -0.23,
       "sinal": "AGUARDAR",
       "score": -39,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 44.0,
+        "rsi": 43.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "BRCO11.SA",
-      "preco": 104.610001,
-      "var_pct": -0.56,
-      "sinal": "VENDER",
-      "score": -52,
+      "preco": 104.0,
+      "var_pct": -0.58,
+      "sinal": "AGUARDAR",
+      "score": -38,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 46.5,
+        "rsi": 44.3,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "TRXF11.SA",
-      "preco": 51.139999,
-      "var_pct": 0.18,
+      "preco": 50.0,
+      "var_pct": -2.23,
       "sinal": "AGUARDAR",
-      "score": -47,
+      "score": -48,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 30.8,
+        "rsi": 28.3,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RBRP11.SA",
-      "preco": 47.389999,
-      "var_pct": -1.58,
+      "preco": 47.5,
+      "var_pct": 0.23,
       "sinal": "AGUARDAR",
       "score": 38,
       "indicadores": {
         "hilo": "Acima",
         "supertrend": "Alta",
-        "rsi": 55.0,
+        "rsi": 55.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "HGLG11.SA",
-      "preco": 141.770004,
-      "var_pct": 0.12,
+      "preco": 140.449997,
+      "var_pct": -0.93,
       "sinal": "AGUARDAR",
-      "score": -40,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 41.8,
+        "rsi": 37.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "XPLG11.SA",
-      "preco": 88.190002,
-      "var_pct": -0.03,
+      "preco": 87.760002,
+      "var_pct": -0.49,
       "sinal": "AGUARDAR",
-      "score": -37,
+      "score": -38,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 46.3,
+        "rsi": 44.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "VILG11.SA",
-      "preco": 88.400002,
-      "var_pct": -0.29,
-      "sinal": "VENDER",
-      "score": -51,
+      "preco": 87.519997,
+      "var_pct": -1.0,
+      "sinal": "AGUARDAR",
+      "score": -38,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 47.6,
+        "rsi": 44.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "BTLG11.SA",
-      "preco": 96.209999,
-      "var_pct": -0.61,
+      "preco": 95.900002,
+      "var_pct": -0.32,
       "sinal": "AGUARDAR",
-      "score": -8,
+      "score": -39,
       "indicadores": {
         "hilo": "Abaixo",
-        "supertrend": "Alta",
-        "rsi": 44.2,
+        "supertrend": "Baixa",
+        "rsi": 42.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "LVBI11.SA",
-      "preco": 98.43,
-      "var_pct": -1.45,
+      "preco": 99.769997,
+      "var_pct": 1.36,
       "sinal": "AGUARDAR",
-      "score": 3,
+      "score": 5,
       "indicadores": {
         "hilo": "Acima",
         "supertrend": "Baixa",
-        "rsi": 47.0,
+        "rsi": 50.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "GGRC11.SA",
-      "preco": 8.03,
-      "var_pct": -0.74,
+      "preco": 8.04,
+      "var_pct": 0.12,
       "sinal": "AGUARDAR",
-      "score": -41,
+      "score": -40,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 40.3,
+        "rsi": 40.9,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RBRL11.SA",
-      "preco": 68.93,
-      "var_pct": -0.48,
+      "preco": 67.900002,
+      "var_pct": -1.49,
       "sinal": "AGUARDAR",
-      "score": -40,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 41.8,
+        "rsi": 38.0,
         "squeeze": true
       },
       "timeframe": "1d"
     },
     {
       "ativo": "VISC11.SA",
-      "preco": 97.510002,
-      "var_pct": -2.01,
+      "preco": 96.82,
+      "var_pct": -0.71,
+      "sinal": "VENDER",
+      "score": -54,
+      "indicadores": {
+        "hilo": "Abaixo",
+        "supertrend": "Baixa",
+        "rsi": 43.4,
+        "squeeze": false
+      },
+      "timeframe": "1d"
+    },
+    {
+      "ativo": "XPML11.SA",
+      "preco": 86.5,
+      "var_pct": -1.21,
+      "sinal": "AGUARDAR",
+      "score": -41,
+      "indicadores": {
+        "hilo": "Abaixo",
+        "supertrend": "Baixa",
+        "rsi": 39.3,
+        "squeeze": false
+      },
+      "timeframe": "1d"
+    },
+    {
+      "ativo": "HSML11.SA",
+      "preco": 77.010002,
+      "var_pct": -2.35,
+      "sinal": "AGUARDAR",
+      "score": -39,
+      "indicadores": {
+        "hilo": "Abaixo",
+        "supertrend": "Baixa",
+        "rsi": 43.8,
+        "squeeze": false
+      },
+      "timeframe": "1d"
+    },
+    {
+      "ativo": "HGRU11.SA",
+      "preco": 113.0,
+      "var_pct": -0.81,
+      "sinal": "AGUARDAR",
+      "score": -38,
+      "indicadores": {
+        "hilo": "Abaixo",
+        "supertrend": "Baixa",
+        "rsi": 45.2,
+        "squeeze": false
+      },
+      "timeframe": "1d"
+    },
+    {
+      "ativo": "HGBS11.SA",
+      "preco": 17.17,
+      "var_pct": -0.98,
       "sinal": "AGUARDAR",
       "score": -38,
       "indicadores": {
@@ -227,211 +283,155 @@
       "timeframe": "1d"
     },
     {
-      "ativo": "XPML11.SA",
-      "preco": 87.559998,
-      "var_pct": -2.0,
-      "sinal": "AGUARDAR",
-      "score": -10,
-      "indicadores": {
-        "hilo": "Abaixo",
-        "supertrend": "Alta",
-        "rsi": 41.7,
-        "squeeze": false
-      },
-      "timeframe": "1d"
-    },
-    {
-      "ativo": "HSML11.SA",
-      "preco": 78.860001,
-      "var_pct": -0.06,
-      "sinal": "AGUARDAR",
-      "score": -36,
-      "indicadores": {
-        "hilo": "Abaixo",
-        "supertrend": "Baixa",
-        "rsi": 48.7,
-        "squeeze": false
-      },
-      "timeframe": "1d"
-    },
-    {
-      "ativo": "HGRU11.SA",
-      "preco": 113.919998,
-      "var_pct": 0.15,
-      "sinal": "AGUARDAR",
-      "score": -36,
-      "indicadores": {
-        "hilo": "Abaixo",
-        "supertrend": "Baixa",
-        "rsi": 48.4,
-        "squeeze": false
-      },
-      "timeframe": "1d"
-    },
-    {
-      "ativo": "HGBS11.SA",
-      "preco": 17.34,
-      "var_pct": -1.48,
-      "sinal": "AGUARDAR",
-      "score": -6,
-      "indicadores": {
-        "hilo": "Abaixo",
-        "supertrend": "Alta",
-        "rsi": 47.8,
-        "squeeze": false
-      },
-      "timeframe": "1d"
-    },
-    {
       "ativo": "TGAR11.SA",
-      "preco": 29.98,
-      "var_pct": 0.33,
+      "preco": 29.26,
+      "var_pct": -2.4,
       "sinal": "AGUARDAR",
-      "score": -43,
+      "score": -45,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 36.1,
+        "rsi": 33.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RBVA11.SA",
-      "preco": 7.34,
-      "var_pct": -2.52,
+      "preco": 7.2,
+      "var_pct": -1.91,
       "sinal": "AGUARDAR",
-      "score": -43,
+      "score": -45,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 36.5,
+        "rsi": 33.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "MXRF11.SA",
-      "preco": 8.67,
-      "var_pct": -0.69,
-      "sinal": "AGUARDAR",
-      "score": 4,
+      "preco": 8.5,
+      "var_pct": -1.96,
+      "sinal": "VENDER",
+      "score": -55,
       "indicadores": {
-        "hilo": "Acima",
+        "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 48.4,
+        "rsi": 41.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KNCR11.SA",
-      "preco": 101.949997,
-      "var_pct": 0.01,
+      "preco": 101.93,
+      "var_pct": -0.02,
       "sinal": "AGUARDAR",
       "score": -37,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 46.9,
+        "rsi": 46.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KNIP11.SA",
-      "preco": 85.860001,
-      "var_pct": -0.51,
+      "preco": 86.199997,
+      "var_pct": 0.4,
       "sinal": "AGUARDAR",
-      "score": -7,
+      "score": -6,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Alta",
-        "rsi": 46.8,
+        "rsi": 48.4,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KNSC11.SA",
-      "preco": 8.18,
-      "var_pct": -1.45,
+      "preco": 8.07,
+      "var_pct": -1.34,
       "sinal": "AGUARDAR",
-      "score": -40,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 42.1,
+        "rsi": 38.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "CPTS11.SA",
-      "preco": 6.8,
-      "var_pct": -1.02,
-      "sinal": "VENDER",
-      "score": -53,
+      "preco": 6.73,
+      "var_pct": -1.03,
+      "sinal": "AGUARDAR",
+      "score": -40,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 44.8,
+        "rsi": 41.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "VGIP11.SA",
-      "preco": 62.759998,
-      "var_pct": -0.3,
+      "preco": 63.060001,
+      "var_pct": 0.48,
       "sinal": "AGUARDAR",
-      "score": -41,
+      "score": -40,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 39.5,
+        "rsi": 41.2,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "HGCR11.SA",
-      "preco": 86.050003,
-      "var_pct": -0.67,
+      "preco": 85.589996,
+      "var_pct": -0.53,
       "sinal": "AGUARDAR",
-      "score": -38,
+      "score": -39,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 44.2,
+        "rsi": 42.9,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "VGIR11.SA",
-      "preco": 8.45,
-      "var_pct": -0.24,
+      "preco": 8.19,
+      "var_pct": -3.08,
       "sinal": "AGUARDAR",
-      "score": -7,
+      "score": -40,
       "indicadores": {
         "hilo": "Abaixo",
-        "supertrend": "Alta",
-        "rsi": 47.0,
+        "supertrend": "Baixa",
+        "rsi": 40.9,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RECR11.SA",
-      "preco": 66.949997,
-      "var_pct": -1.41,
-      "sinal": "VENDER",
-      "score": -54,
+      "preco": 64.339996,
+      "var_pct": -3.9,
+      "sinal": "AGUARDAR",
+      "score": -43,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 44.1,
+        "rsi": 36.3,
         "squeeze": false
       },
       "timeframe": "1d"
@@ -439,7 +439,7 @@
     {
       "ativo": "DEVA11.SA",
       "preco": 12.92,
-      "var_pct": -3.58,
+      "var_pct": 0.0,
       "sinal": "AGUARDAR",
       "score": -46,
       "indicadores": {
@@ -452,140 +452,140 @@
     },
     {
       "ativo": "OUJP11.SA",
-      "preco": 55.700001,
-      "var_pct": -0.5,
+      "preco": 54.5,
+      "var_pct": -2.15,
       "sinal": "AGUARDAR",
-      "score": -43,
+      "score": -45,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 37.2,
+        "rsi": 33.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "VRTA11.SA",
-      "preco": 62.580002,
-      "var_pct": -0.93,
+      "preco": 62.25,
+      "var_pct": -0.53,
       "sinal": "AGUARDAR",
-      "score": -41,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 39.8,
+        "rsi": 38.7,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "SNCI11.SA",
-      "preco": 79.43,
-      "var_pct": -0.6,
+      "preco": 78.5,
+      "var_pct": -1.17,
       "sinal": "AGUARDAR",
-      "score": -36,
+      "score": -38,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 49.0,
+        "rsi": 45.0,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "BCRI11.SA",
-      "preco": 50.290001,
-      "var_pct": 0.08,
+      "preco": 49.25,
+      "var_pct": -2.07,
       "sinal": "AGUARDAR",
-      "score": 39,
+      "score": 35,
       "indicadores": {
         "hilo": "Acima",
         "supertrend": "Alta",
-        "rsi": 56.4,
+        "rsi": 50.6,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RECT11.SA",
-      "preco": 32.029999,
-      "var_pct": -1.9,
+      "preco": 31.709999,
+      "var_pct": -1.0,
       "sinal": "AGUARDAR",
-      "score": 37,
+      "score": 6,
       "indicadores": {
         "hilo": "Acima",
-        "supertrend": "Alta",
-        "rsi": 54.1,
+        "supertrend": "Baixa",
+        "rsi": 51.4,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "HFOF11.SA",
-      "preco": 5.39,
-      "var_pct": -1.28,
+      "preco": 5.35,
+      "var_pct": -0.74,
       "sinal": "AGUARDAR",
-      "score": -41,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 40.1,
+        "rsi": 39.0,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KFOF11.SA",
-      "preco": 72.480003,
-      "var_pct": -0.96,
-      "sinal": "VENDER",
-      "score": -52,
+      "preco": 71.400002,
+      "var_pct": -1.49,
+      "sinal": "AGUARDAR",
+      "score": -39,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 47.4,
+        "rsi": 43.4,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "XPSF11.SA",
-      "preco": 5.84,
-      "var_pct": -1.35,
+      "preco": 5.81,
+      "var_pct": -0.51,
       "sinal": "AGUARDAR",
-      "score": 33,
+      "score": -8,
       "indicadores": {
-        "hilo": "Acima",
+        "hilo": "Abaixo",
         "supertrend": "Alta",
-        "rsi": 47.3,
+        "rsi": 45.8,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "ALZR11.SA",
-      "preco": 9.74,
-      "var_pct": 0.0,
+      "preco": 9.72,
+      "var_pct": -0.21,
       "sinal": "AGUARDAR",
       "score": 36,
       "indicadores": {
         "hilo": "Acima",
         "supertrend": "Alta",
-        "rsi": 51.9,
+        "rsi": 51.0,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "RZAG11.SA",
-      "preco": 7.48,
-      "var_pct": 0.0,
+      "preco": 7.37,
+      "var_pct": -1.47,
       "sinal": "AGUARDAR",
-      "score": -9,
+      "score": -42,
       "indicadores": {
         "hilo": "Abaixo",
-        "supertrend": "Alta",
-        "rsi": 42.9,
+        "supertrend": "Baixa",
+        "rsi": 39.1,
         "squeeze": false
       },
       "timeframe": "1d"
@@ -593,7 +593,7 @@
     {
       "ativo": "VGIA11.SA",
       "preco": 8.26,
-      "var_pct": -0.48,
+      "var_pct": 0.0,
       "sinal": "AGUARDAR",
       "score": -4,
       "indicadores": {
@@ -606,28 +606,28 @@
     },
     {
       "ativo": "RURA11.SA",
-      "preco": 7.2,
-      "var_pct": -1.23,
+      "preco": 7.22,
+      "var_pct": 0.28,
       "sinal": "AGUARDAR",
-      "score": -40,
+      "score": -39,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 41.9,
+        "rsi": 43.0,
         "squeeze": false
       },
       "timeframe": "1d"
     },
     {
       "ativo": "KNCA11.SA",
-      "preco": 83.0,
-      "var_pct": -1.05,
+      "preco": 83.160004,
+      "var_pct": 0.19,
       "sinal": "AGUARDAR",
-      "score": -39,
+      "score": -38,
       "indicadores": {
         "hilo": "Abaixo",
         "supertrend": "Baixa",
-        "rsi": 43.5,
+        "rsi": 44.5,
         "squeeze": false
       },
       "timeframe": "1d"
